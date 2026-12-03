@@ -1,0 +1,6 @@
+# compiled classes
+bin/
+*.class
+
+# local database password
+db.properties
